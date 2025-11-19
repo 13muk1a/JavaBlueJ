@@ -18,6 +18,9 @@ public class workshop3{
             System.out.println(workshop3.qty);
             System.out.println(workshop3.qty);
             
+            System,out.println("Third Week of programming."); // yo line of code chai store bhako hudena github ma bc hamile share garepachi matra rakhim 
+            
+            
             
         }
     }
